@@ -1,10 +1,27 @@
-# Welcome to the Secure Coffee Shop Security Lab
+# ☕ Secure Coffee Shop Security Lab
 
-**CIS 3353 - Secure Coffee Shop Security Lab**  
-*University of the Incarnate Word | Spring 2026*
+**Task Tracking:**
+- **Size:** S
+- **Assignee:** Project Lead
 
-## Executive Summary: What This Project Does
+---
 
+## Navigation
+
+* [Sprint Notes](Sprint-Notes)
+* [Architecture Decisions](Architecture-Decisions)
+* [Final Report](Final-Report)
+* [Home](Home)
+* [Architecture & Networking](Architecture-and-Networking)
+* [The Lab Environment](The-Lab-Environment)
+* [Deployment Guide](Deployment-Guide)
+* [Attack Scenarios](Attack-Scenarios)
+* [Defensive Strategy](Defensive-Strategy)
+* [Command Reference](Command-Reference)
+
+---
+
+## What is this project?
 Imagine a small coffee shop called **"Jokopi"** that runs a website where customers can browse the menu, place orders, and leave reviews. Like many small businesses, Jokopi's website has security problems: weak passwords, no input validation, and no monitoring. An attacker could steal customer data, bring down the website, or deface it — and nobody would even know.
 
 This project builds that entire scenario in Docker containers on your computer. You will:
@@ -17,6 +34,9 @@ This project builds that entire scenario in Docker containers on your computer. 
 > The key moment in this lab is when Wazuh detects an attack and tells the firewall to block the attacker's IP address **without any human intervention**. That is the automated incident response pipeline this project demonstrates.
 
 ## Course Module Mapping
+
+**CIS 3353 - Secure Coffee Shop Security Lab**  
+*University of the Incarnate Word | Spring 2026*
 
 | Module | Title | SY0-701 Domain | How This Project Covers It |
 |--------|-------|----------------|----------------------------|
