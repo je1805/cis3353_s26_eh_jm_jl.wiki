@@ -9,19 +9,19 @@
 ## Navigation / Table of Contents
 
 **Project Documentation**
-1. **[Home](Home)**: Executive summary, course module mapping, and project overview.
-2. **[Architecture Decisions](Architecture-Decisions)**: System design, container structure, and defense-in-depth choices.
-3. **[Final Report](Final-Report)**: Comprehensive findings, vulnerability analysis, and remediation steps.
+* **[Home](Home)**: Executive summary, course module mapping, and project overview.
+* **[Architecture Decisions](Architecture-Decisions)**: System design, container structure, and defense-in-depth choices.
+* **[Final Report](Final-Report)**: Comprehensive findings, vulnerability analysis, and remediation steps.
 
 **Environment & Setup**
-4. **[The Lab Environment](The-Lab-Environment)**: Overview of the Docker containers, target web application, and attacker machines.
-5. **[Deployment Guide](Deployment-Guide)**: Step-by-step instructions on how to build and spin up the Jokopi environment.
-6. **[Architecture & Networking](Architecture-and-Networking)**: Detailed network diagrams, port configurations, and traffic flows.
+* **[The Lab Environment](The-Lab-Environment)**: Overview of the Docker containers, target web application, and attacker machines.
+* **[Deployment Guide](Deployment-Guide)**: Step-by-step instructions on how to build and spin up the Jokopi environment.
+* **[Architecture & Networking](Architecture-and-Networking)**: Detailed network diagrams, port configurations, and traffic flows.
 
 **Security Operations (Attack & Defend)**
-7. **[Attack Scenarios](Attack-Scenarios)**: Step-by-step demonstrations of SQL injection, XSS, brute-force, and directory traversal.
-8. **[Defensive Strategy](Defensive-Strategy)**: Configuring the Wazuh SIEM, active response, and pfSense-style firewall policies.
-9. **[Command Reference](Command-Reference)**: Cheat sheet for Docker, Wazuh, Kali Linux, and firewall commands used in the lab.
+* **[Attack Scenarios](Attack-Scenarios)**: Step-by-step demonstrations of SQL injection, XSS, brute-force, and directory traversal.
+* **[Defensive Strategy](Defensive-Strategy)**: Configuring the Wazuh SIEM, active response, and pfSense-style firewall policies.
+* **[Command Reference](Command-Reference)**: Cheat sheet for Docker, Wazuh, Kali Linux, and firewall commands used in the lab.
 
 ---
 
