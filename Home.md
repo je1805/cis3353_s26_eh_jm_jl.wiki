@@ -1,5 +1,10 @@
 # ☕ Secure Coffee Shop Security Lab
 
+**Task Tracking:**
+- **Size:** S
+- **Assignee:** Project Lead
+
+---
 
 ## Navigation / Table of Contents
 
@@ -46,6 +51,4 @@ This project builds that entire scenario in Docker containers on your computer. 
 | **Mod 9** | Infrastructure Security | Security Architecture (3.0) | pfSense-style firewall with default-deny policy, NAT, rate limiting, Suricata IDS, and automated Wazuh-triggered blocking. |
 
 ## Team Members
-* Emily Hernandez - Project Lead
-* Jediah Mayberry - System Architect
-* Jeraldhin Leon - Security Analyst
+*Developed for CIS 3353 Computer Systems Security group project.*
