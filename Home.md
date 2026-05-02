@@ -1,23 +1,17 @@
 # ☕ Secure Coffee Shop Security Lab
 
-**Task Tracking:**
-- **Size:** S
-- **Assignee:** Project Lead
+## Table of Contents
 
----
-
-## Navigation
-
-* [Sprint Notes](Sprint-Notes)
-* [Architecture Decisions](Architecture-Decisions)
-* [Final Report](Final-Report)
-* [Home](Home)
-* [Architecture & Networking](Architecture-and-Networking)
-* [The Lab Environment](The-Lab-Environment)
-* [Deployment Guide](Deployment-Guide)
-* [Attack Scenarios](Attack-Scenarios)
-* [Defensive Strategy](Defensive-Strategy)
-* [Command Reference](Command-Reference)
+1. [Sprint Notes](Sprint-Notes)
+2. [Architecture Decisions](Architecture-Decisions)
+3. [Final Report](Final-Report)
+4. [Home](Home)
+5. [Architecture & Networking](Architecture-and-Networking)
+6. [The Lab Environment](The-Lab-Environment)
+7. [Deployment Guide](Deployment-Guide)
+8. [Attack Scenarios](Attack-Scenarios)
+9. [Defensive Strategy](Defensive-Strategy)
+10. [Command Reference](Command-Reference)
 
 ---
 
