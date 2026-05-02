@@ -1,10 +1,5 @@
 # ☕ Secure Coffee Shop Security Lab
 
-**Task Tracking:**
-- **Size:** S
-- **Assignee:** Project Lead
-
----
 
 ## Navigation / Table of Contents
 
